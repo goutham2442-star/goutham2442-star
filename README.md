@@ -135,8 +135,8 @@ I’m especially interested in **AI features that explain their output, interfac
 ## 05 / Live activity
 
 <!-- ACTIVITY:START -->
+- **2026-11-30** · Created branch in [goutham2442-star/Python_RAG](https://github.com/goutham2442-star/Python_RAG)
 - **2026-11-26** · Created branch in [goutham2442-star/onlinequiz-MERNstack](https://github.com/goutham2442-star/onlinequiz-MERNstack)
-- **2026-11-26** · Pushed 0 commit(s) to [goutham2442-star/onlinequiz-MERNstack](https://github.com/goutham2442-star/onlinequiz-MERNstack)
 - **2026-11-26** · Pushed 0 commit(s) to [goutham2442-star/onlinequiz-MERNstack](https://github.com/goutham2442-star/onlinequiz-MERNstack)
 - **2026-11-26** · Pushed 0 commit(s) to [goutham2442-star/onlinequiz-MERNstack](https://github.com/goutham2442-star/onlinequiz-MERNstack)
 - **2026-11-26** · Pushed 0 commit(s) to [goutham2442-star/onlinequiz-MERNstack](https://github.com/goutham2442-star/onlinequiz-MERNstack)
